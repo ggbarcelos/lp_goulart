@@ -254,3 +254,17 @@ if (reachSection) {
     reachSection.classList.add('is-visible');
   }
 }
+
+// Keep the floating contact out of sections that already offer WhatsApp.
+if ('IntersectionObserver' in window) {
+  const floatingContact = document.querySelector('.whatsapp-float');
+  const visibleContacts = new Set();
+  const contactVisibility = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) visibleContacts.add(entry.target);
+      else visibleContacts.delete(entry.target);
+    }
+    floatingContact.hidden = visibleContacts.size > 0;
+  });
+  document.querySelectorAll('.hero, .contact, .footer').forEach(section => contactVisibility.observe(section));
+}

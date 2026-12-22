@@ -12,7 +12,7 @@ A hero usa uma paisagem rural panorâmica, a mensagem “Defesa jurídica para q
 
 O navbar fica disponível durante a navegação, adota um fundo claro ao rolar e indica a seção atual. O menu de áreas oferece quatro atalhos que selecionam o serviço correspondente. No celular e no tablet, torna-se um menu expansível.
 
-O botão do navbar usa o ícone enviado da **Justina**, o texto “Acessar Justina” e a identificação “Área de parceiros”. Não exibe aviso de lançamento. O acesso abre `justina.html`, refatorada com a logo completa sobre fundo claro e um painel verde que informa o desenvolvimento e a indisponibilidade do login. O futuro acesso por login e senha é exclusivo para parceiros comerciais. A página oferece retorno ao site e contato com a equipe; funciona sem JavaScript e não possui campos nem coleta de credenciais. Quando a plataforma for lançada, atualizar os destinos dos acessos desktop, móvel e alternativo sem JavaScript para a URL real.
+O cabeçalho mantém dois links diretos para a Justina, com destaque para o [Portal do parceiro](https://parceiros.advgoulart.com.br/) e um cadeado no [Painel interno](https://painel.advgoulart.com.br/). No celular, os dois ficam na segunda linha, fora do menu. Os portais ainda usam o ambiente de testes. A página justina.html preserva o acesso por links antigos e identifica esse ambiente.
 
 As quatro seções seguintes organizam o conteúdo:
 
